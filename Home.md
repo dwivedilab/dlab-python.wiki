@@ -1,0 +1,3 @@
+Welcome to the dlab wiki!
+
+This repository contains the dlab python module created for the Dwivedi Brain and Language Lab by Janahan Selvanayagam (seljanahan@hotmail.com).  This module contains python code useful for plotting EEG data (jsplot), filtering and plotting reading time data (jsfiltering) and importing data from e-prime's excel formatted text files (jsimport - will eventually add some functionality for import from psychopy)
