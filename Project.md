@@ -1,6 +1,6 @@
 ## Signature:
 ```python
-EEG.Project()
+dlab.EEG.Project()
 ```
 
 ## Description:
