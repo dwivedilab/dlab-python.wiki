@@ -8,7 +8,7 @@ Exports and saves the supplied pandas.DataFrame to a single SPSS data file (.sav
 ### Required Arguments:
 * **filename** (_str_)
 
-  file name of exported excel file. Must end with '.sav'  
+  File name of exported excel file. Must end with '.sav'  
 
   &nbsp;  
 * **df** (_pandas.DataFrame_)
@@ -20,7 +20,7 @@ Exports and saves the supplied pandas.DataFrame to a single SPSS data file (.sav
 ### Optional Arguments:
 * **reset_index** (_bool_), default = False
 
-  resets the index and adds it to the SPSS data file as a column. Useful in PPT is an index.
+  Resets the index and adds it to the SPSS data file as a column. Useful in PPT is an index.
   
 &nbsp;
 * **DataType** (_int_), default = 0 (Numerical Data)
