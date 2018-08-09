@@ -8,7 +8,7 @@ Exports and saves the supplied pandas.DataFrame(s) to separate sheets in a singl
 ### Required Arguments:
 * **filename** (_str_)
 
-  file name of exported excel file. Must end with '.xlsx'  
+  File name of the exported excel file. Must end with '.xlsx'  
 
   &nbsp;  
 * **dfs** (_list of pandas.DataFrame_)
