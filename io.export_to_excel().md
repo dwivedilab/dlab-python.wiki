@@ -2,7 +2,7 @@
 dlab.io.export_to_excel(filename, dfs, output_sheet_names)
 
 ## Description:
-Exports the supplied pandas.DataFrame(s) to separate sheets in a single excel file.  This should be run at the end of a notebook.
+Exports and saves the supplied pandas.DataFrame(s) to separate sheets in a single excel file (.xlsx).  This should be run at the end of a notebook.
 
 ## Parameters:
 ### Required Arguments:
@@ -21,7 +21,7 @@ Exports the supplied pandas.DataFrame(s) to separate sheets in a single excel fi
   Name of the sheet in the exported Excel file. For each DataFrame provided in 'dfs', a sheet name must also be supplied as a [list].
 
 ## Returns:
-pandas.DataFrame
+None
 
 ## Notes:
 
