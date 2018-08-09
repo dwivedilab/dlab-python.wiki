@@ -25,5 +25,5 @@ pandas.DataFrame
 ```python
 import dlab.EEG as EEG
 MyExperiment = EEG.Project()
-MyExperiment.load(path = r'C:\\Users\...\MyExperiment\EMSE\Original)
+MyExperiment.load(path = r'C:\\Users\...\MyExperiment\EMSE\Original')
 ```
