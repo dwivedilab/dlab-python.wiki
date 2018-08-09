@@ -1,5 +1,7 @@
 ## Signature:
+```python
 dlab.io.import_from_excel(filename, sheetname)
+```
 
 ## Description:
 Imports data from an Excel FIle (.xlsx) into a pandas.DataFrame called 'xl'. 
