@@ -1,6 +1,6 @@
 ## Signature:
 ```python
-Project()
+EEG.Project()
 ```
 
 ## Description:
