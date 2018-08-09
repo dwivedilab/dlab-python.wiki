@@ -25,5 +25,5 @@ _str_
 ```python
 import dlab.EEG as EEG
 MyExperiment = EEG.Project()
-Project.summary(sections = ['Data', 'Grands'])
+MyExperiment.summary(sections = ['Data', 'Grands'])
 ```
