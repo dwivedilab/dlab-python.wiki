@@ -4,7 +4,7 @@ dlab.EEG.Project.load_pickle(self, path)
 ```
 
 ## Description:
-If the Project has been generated and saved before, the pickle file can be loaded using this function returning a Project object.
+If the Project has been generated and saved before, the pickle file can be loaded using this function returning a Project object. Loading from the pickle is faster than loading from the EMSE files each time.
 
 ## Parameters:
 ### Required Arguments:
