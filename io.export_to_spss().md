@@ -1,5 +1,7 @@
 ## Signature:
+```python
 dlab.io.export_to_spss(filename, df, reset_index = False, DataType = 0, measure = 'scale', column_width = 8, align = 'right')
+```
 
 ## Description:
 Exports and saves the supplied pandas.DataFrame to a single SPSS data file (.sav).  This should be run at the end of a notebook.
