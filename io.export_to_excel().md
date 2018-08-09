@@ -18,9 +18,9 @@ Pandas DataFrame
 
 ### Examples:
 `
-import dlab.io
-io.export_to_excel(filename = Data
-                   dfs = [df_EEG, df_Beh, df_extradata)
-                   output_sheet_names = [EEG Data, Behavioural Data, Extra Data]
+import dlab.io  
+io.export_to_excel(filename = Data  
+                   dfs = [df_EEG, df_Beh, df_extradata)  
+                   output_sheet_names = [EEG Data, Behavioural Data, Extra Data]  
                    )
 `
