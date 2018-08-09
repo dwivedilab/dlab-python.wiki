@@ -25,5 +25,5 @@ pandas.DataFrame
 ```python
 import dlab.EEG as EEG
 MyExperiment = EEG.Project()
-Project.load_pickle(name = 'MyExperiment 2ppts.p')
+MyExperiment.load_pickle(name = 'MyExperiment 2ppts.p')
 ```
