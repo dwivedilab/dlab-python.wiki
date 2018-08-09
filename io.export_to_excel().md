@@ -1,5 +1,7 @@
 ## Signature:
+```python
 dlab.io.export_to_excel(filename, dfs, output_sheet_names)
+```
 
 ## Description:
 Exports and saves the supplied pandas.DataFrame(s) to separate sheets in a single excel file (.xlsx).  This should be run at the end of a notebook.
