@@ -35,5 +35,5 @@ pandas.DataFrame
 ```python
 import dlab.EEG as EEG
 MyExperiment = EEG.Project()
-MyExperiment.compute_diffs(minuend = condition2, subtrahend = condition1, difference = cond2_minus_cond1)
+MyExperiment.compute_diffs(minuend = 'condition2', subtrahend = 'condition1', difference = 'cond2_minus_cond1')
 ```
