@@ -3,6 +3,6 @@ The io.py submodule contains 3 visible functions: import_data, export_to_excel, 
 
 
 ## Functions:
-* import_data
-* export_to_excel
-* export_to_spss
+* **import_data**
+* **export_to_excel**
+* **export_to_spss**
