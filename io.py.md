@@ -5,7 +5,7 @@ Any Importing or Exporting functions built in the future will be put in this sub
 
 
 ## Functions:
-* **import_data**
+* **import_from_excel**
 * **export_to_excel**
 * **export_to_spss**
-* **import_from_excel**
+* **import_data**
