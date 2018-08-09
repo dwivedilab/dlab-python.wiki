@@ -13,5 +13,5 @@
   * [(TESTING) Config]()
 
 * [EEG.py](https://github.com/dwivedilab/dlab/wiki/EEG.py)
-  * [Project]()
-  * [settings]()
+  * [Project](https://github.com/dwivedilab/dlab/wiki/Project)
+  * [settings](https://github.com/dwivedilab/dlab/wiki/settings)
