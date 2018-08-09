@@ -25,5 +25,5 @@ None
 ```python
 import dlab.EEG as EEG
 MyExperiment = EEG.Project()
-Project.save_pickle(name = 'MyExperiment 2ppts.p')
+MyExperiment.save_pickle(name = 'MyExperiment 2ppts.p')
 ```
