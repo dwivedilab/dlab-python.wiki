@@ -5,7 +5,7 @@ This property represents the number of unique participants loaded in the Project
 Returns the number of participants loaded in _self.data_
 
 ## Setter
-None Implemented Currently
+None
 
 ## Example
 ```python
