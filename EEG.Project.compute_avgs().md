@@ -30,5 +30,5 @@ pandas.DataFrame
 ```python
 import dlab.EEG as EEG
 MyExperiment = EEG.Project()
-MyExperiment.compute_avgs(inputs = ['cond1', 'cond2', 'cond3'], output = 'Grand of cond123')
+MyExperiment.compute_avgs(inputs = ['cond1', 'cond2', 'cond3'], output = 'Average of cond123')
 ```
