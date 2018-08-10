@@ -13,14 +13,14 @@ Plot ERP waveforms for any number of conditions (optimal viewing at 1-4 conditio
   This is a source for the data, this can be any dataframe with conditions as the index, electrodes as columns and a 't' column. It will likely be a self.grands['NAME'] OR self.ppt(PPTID)
 
 &nbsp;
-* **conditions** (_str or list_)
+* **conditions** (_str_ or _list_)
 
   This can be a single string or a list of strings. Ex: 'Condition1' OR ['Condition1','Condition2']
 
 ### Optional Arguments:
-* **electrodes** (_str or list of str or list of list of str_), default = 'midlines'
+* **electrodes** (_str_ or _list of str_ or _list of list of str_), default = 'midlines'
 
-   String specifying a layout found in self.settings.electrode_layouts OR a 1 or 2 dimensional list of electrodes ex: 'midlines' OR `['Fz','FCz'], [['Fz'],['FCz']], [['Fz','FCz'],['Cz','CPz']]`
+   String specifying a layout found in self.settings.electrode_layouts OR a 1 or 2 dimensional list of electrodes ex: 'midlines' OR `['Fz','FCz']` OR `[['Fz'],['FCz']], [['Fz','FCz'],['Cz','CPz']]`
 
 &nbsp;
 * **colours** (_None or list of str_), default = None
