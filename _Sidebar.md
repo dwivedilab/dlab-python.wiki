@@ -10,7 +10,7 @@
   <li><a href="https://github.com/dwivedilab/dlab/wiki/io.import_from_excel()">import_from_excel</a></li>
   <li><a href="https://github.com/dwivedilab/dlab/wiki/io.export_to_excel()">export_to_excel</a></li>
   <li><a href="https://github.com/dwivedilab/dlab/wiki/io.export_to_spss()">export_to_spss</a></li>
-  <li><a href="https://github.com/dwivedilab/dlab/wiki/io.import_data()">import_data</a></li>
+  <li><a href="https://github.com/dwivedilab/dlab/wiki/io.import_from_eprime()">import_from_eprime</a></li>
   </ul>
 </details>
 
