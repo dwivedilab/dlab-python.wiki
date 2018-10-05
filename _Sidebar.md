@@ -4,7 +4,7 @@
 
 <details>
   <summary>
-    <a href="https://github.com/dwivedilab/dlab/wiki/io.py"><strong>io.py</strong></a>
+    <a href="https://github.com/dwivedilab/dlab/wiki/io.py">io.py</a>
   </summary>
   <ul>
   <li><a href="https://github.com/dwivedilab/dlab/wiki/io.import_from_excel()">import_from_excel</a></li>
@@ -16,7 +16,7 @@
 
 <details>
   <summary>
-    <a href="https://github.com/dwivedilab/dlab/wiki/BEH.py"><strong>(FIX THIS SC) BEH.py</strong></a>
+    <a href="https://github.com/dwivedilab/dlab/wiki/BEH.py">(FIX THIS SC) BEH.py</a>
   </summary>
   <ul>
   <li><a href="https://github.com/dwivedilab/dlab/wiki/EEG.Project()">Project</a></li>
@@ -56,7 +56,7 @@
 
 <details>
   <summary>
-    <a href="https://github.com/dwivedilab/dlab/wiki/EEG.py"><strong>EEG.py</strong></a>
+    <a href="https://github.com/dwivedilab/dlab/wiki/EEG.py">EEG.py</a>
   </summary>
   <ul>
   <li><a href="https://github.com/dwivedilab/dlab/wiki/EEG.Project()">Project</a></li>
