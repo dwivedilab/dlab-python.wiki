@@ -9,7 +9,7 @@ None
 
 ## Example
 ```python
->>> import dlab.EEG as EEG
+>>> import dlab.BEH as BEH
 >>> MyExperiment = EEG.Project()
 >>> MyExperiment.load(r"mypath")
 >>> MyExperiment.N
