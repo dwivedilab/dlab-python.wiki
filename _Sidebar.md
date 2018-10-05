@@ -25,7 +25,7 @@
       Public Methods
     </summary>
     <ul>
-    <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.CompQdata()">CompQdata</a></li>
+    <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.CompQdata">CompQdata</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.RTdata()">RTdata</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.compute_avgs()">compute_avgs</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.data">data</a></li>
