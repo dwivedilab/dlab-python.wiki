@@ -5,7 +5,7 @@ This property represents the list of unique conditions loaded in the Project
 Returns the list of all conditions loaded in _self.data_
 
 ## Setter
-None Implemented Currently
+Sets the conditions to be used from EEG.data
 
 ## Example
 ```python
@@ -14,4 +14,12 @@ None Implemented Currently
 >>> MyExperiment.load(r"mypath")
 >>> MyExperiment.conditions
 ['cond1','cond2','cond3']
+```
+
+```python
+>>> import dlab.EEG as EEG
+>>> MyExperiment = EEG.Project()
+>>> MyExperiment.load(r"mypath")
+>>> MyExperiment.conditions = ['cond1','cond3']
+['cond1','cond3']
 ```
