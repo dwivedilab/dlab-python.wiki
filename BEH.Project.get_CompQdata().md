@@ -11,13 +11,13 @@ Pulls CompQdata from Project.data Dataframe
 None
 
 ### Optional Arguments:
-required_columns = ['PPT', 'Condition', 'Item','CompQAcc', 'CompQRT']
+None
 
 ## Returns:
 pandas.DataFrame
 
 ## Notes:
-None
+required_columns = ['PPT', 'Condition', 'Item','CompQAcc', 'CompQRT']
 
 ## Examples (FIX):
 ```python
