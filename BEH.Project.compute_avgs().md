@@ -12,7 +12,6 @@ Compute an average of certain conditions for each participant
 
   A list of conditions that are in the data to be average for each ppt
 
-&nbsp;
 * **outputs** (_list of str_)
 
   Condition names for the output averages
@@ -20,17 +19,17 @@ Compute an average of certain conditions for each participant
 ### Optional Arguments:
 * **groupby** (_list of str_)
 
-  Data column names to organize output means by
+  Data column names to organize output means by. Default = ['PPT','Item']
 
 ## Returns:
 pandas.DataFrame
 
 ## Notes:
-
+None
 
 ## Examples (FIX):
 ```python
-import dlab.EEG as EEG
-MyExperiment = EEG.Project()
-MyExperiment.compute_avgs(inputs = ['cond1', 'cond2', 'cond3'], output = 'Average of cond123')
+import dlab.BEH as BEH
+MyExperiment = BEH.Project()
+MyExperiment.compute_avgs(inputs = ['cond1', 'cond2', 'cond3'], outputs = ['cond1','cond2','cond3')
 ```
