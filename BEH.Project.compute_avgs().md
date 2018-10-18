@@ -1,6 +1,6 @@
 ## Signature:
 ```python
-dlab.BEH.Project.compute_avgs(self, inputs, outputs, groupby=[])
+dlab.BEH.Project.compute_avgs(inputs, outputs, groupby=[])
 ```
 
 ## Description:
