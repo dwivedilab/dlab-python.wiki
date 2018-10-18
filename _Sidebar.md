@@ -27,7 +27,6 @@
     <ul>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.CompQdata">CompQdata</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.compute_avgs()">compute_avgs</a></li>
-    <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.data">data</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.get_CompQdata()">get_CompQdata</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.get_RTdata()">get_RTdata</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.get_conditions()">get_condition</a></li>
