@@ -35,5 +35,5 @@ None
 ```python
 import dlab.BEH as BEH
 MyExperiment = BEH.Project()
-MyExperiment.plot_CompQRT(title = 'Plot 1', by = 'Item')
+MyExperiment.plot_CompQRT(title = 'Plot 1', by = 'Item', config = 'QBehQ')
 ```
