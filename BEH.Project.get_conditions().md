@@ -19,7 +19,6 @@ None
 pandas.DataFrame
 
 ## Notes:
-None
 
 ## Example:
 ```python
