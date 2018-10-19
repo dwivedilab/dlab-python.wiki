@@ -4,7 +4,7 @@ dlab.BEH.Project.plot_CompQAcc(self, title, by, conds = [], ppts = [], items = [
 ```
 
 ## Description:
-Plotting function that makes a bar graph based on Comprehension Question Accuracy by condition. Can set the name of the outputted file, or to do a by participant or a by items analysis. Plots can be customized with optional arguments. 
+Plotting function that makes a bar graph based on Comprehension Question Accuracy by condition. Can set the name of the outputted file, or to do a by participant or a by item analysis. Plots can be customized with optional arguments. 
 
 ## Parameters:
 ### Required Arguments:
@@ -12,9 +12,9 @@ Plotting function that makes a bar graph based on Comprehension Question Accurac
 
   Sets the name of the plot file.
 
-* **by** (_str_, either: _'PPT'_ or _'Items'_ )
+* **by** (_str_, either: _'PPT'_ or _'Item'_ )
 
-  Sets how the averages are done, either by 'PPT', or by 'Items'. 
+  Sets how the averages are done, either by 'PPT', or by 'Item'. 
 
 ### Optional Arguments:
 * **conds** (_list of str_)
