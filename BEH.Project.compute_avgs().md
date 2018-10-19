@@ -25,7 +25,6 @@ Compute an average of certain conditions for each participant
 pandas.DataFrame
 
 ## Notes:
-None
 
 ## Examples (FIX):
 ```python
