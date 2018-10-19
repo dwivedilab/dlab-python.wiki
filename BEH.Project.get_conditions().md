@@ -19,9 +19,9 @@ None
 pandas.DataFrame
 
 ## Notes:
+None
 
-
-## Examples (FIX):
+## Example:
 ```python
 import dlab.BEH as BEH
 MyExperiment = BEH.Project()
