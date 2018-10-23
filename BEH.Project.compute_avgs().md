@@ -26,7 +26,7 @@ pandas.DataFrame
 
 ## Notes:
 
-## Examples (FIX):
+## Examples:
 ```python
 import dlab.BEH as BEH
 MyExperiment = BEH.Project()
