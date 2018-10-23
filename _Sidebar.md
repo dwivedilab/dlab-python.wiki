@@ -29,7 +29,7 @@
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.compute_avgs()">compute_avgs</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.get_CompQdata()">get_CompQdata</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.get_RTdata()">get_RTdata</a></li>
-    <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.get_conditions()">get_condition</a></li>
+    <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.get_conditions()">get_conditions</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.load_pickle()">load_pickle</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.plot_CompQAcc()">plot_CompQAcc</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.plot_CompQRT()">plot_CompQRT</a></li>
