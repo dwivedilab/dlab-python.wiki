@@ -21,7 +21,7 @@ Pulls the RT data from the Project.data Dataframe, removes extreme response time
 
   Removes extreme trials that are not between the specified range. Default = [200,5000]
 
-* **identify_missing_data ** (_bool_)
+* **identify_missing_data** (_bool_)
 
   Identifies if there is any missing data points in Project.data. Default = True
 
