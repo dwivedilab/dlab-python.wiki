@@ -33,7 +33,7 @@
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.load_pickle()">load_pickle</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.plot_CompQAcc()">plot_CompQAcc</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.plot_CompQRT()">plot_CompQRT</a></li>
-    <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.plot_configs">plot_configs</a></li>
+    <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.plot_config">plot_config</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.plot_reading_times()">plot_reading_times</a></li>
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.save_pickle()">save_pickle</a></li>
     </ul>
