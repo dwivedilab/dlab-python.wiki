@@ -9,7 +9,6 @@ A Project class which contains BEH data. Has many public functions in order to o
 ## Public Methods:
 * CompQdata
 * compute_avgs
-* data
 * get_CompQdata
 * get_RTdata
 * get_conditions
