@@ -19,7 +19,7 @@ pandas.DataFrame
 ## Notes:
 required_columns = ['PPT', 'Condition', 'Item','CompQAcc', 'CompQRT']
 
-## Examples (FIX):
+## Examples:
 ```python
 import dlab.BEH as BEH
 MyExperiment = BEH.Project()
