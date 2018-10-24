@@ -23,7 +23,7 @@ Plotting function that makes a bar graph based on Response Time (RT) by conditio
 ### Optional Arguments:
 * ****kwargs** (_list of str_)
 
-  Renames column names pull from the data. Default = [] 
+  Renames column names pulled from the data. Default = [] 
 
 ## Returns:
 None
