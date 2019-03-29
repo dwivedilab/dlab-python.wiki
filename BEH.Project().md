@@ -4,7 +4,7 @@ dlab.BEH.Project()
 ```
 
 ## Description:
-A Project class which contains BEH data. Has many public functions in order to organize and manipulate data, as well as plot BEH data. 
+A Project class which contains BEH data. Has many public functions in order to organize and manipulate data, as well as plot BEH data. Uses master DataFrames to store calculated dfs from specific functions (e.g. averages stores results of compute_averages as new df under the averages df).
 
 ## Public Methods:
 * CompQdata
