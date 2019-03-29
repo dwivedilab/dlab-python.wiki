@@ -48,7 +48,6 @@
     <li><a href="https://github.com/dwivedilab/dlab/wiki/BEH.Project.N">N</a></li>
     </ul>
   </details>
-  <li><a href="https://github.com/dwivedilab/dlab/wiki/EEG.Project.settings()">settings</a></li>
 </details>
 
 <details>
