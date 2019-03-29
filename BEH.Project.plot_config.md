@@ -4,7 +4,7 @@ dlab.BEH.Project.plot_configs
 ```
 
 ## Description:
-Class object that stores the plotting configs for specific experiments. ***
+Class object that stores the plotting configs for specific experiments. *NEEDS TO BE UPDATED BY JS, SEE ISSUES*
 
 ## Parameters:
 ### Required Arguments:
