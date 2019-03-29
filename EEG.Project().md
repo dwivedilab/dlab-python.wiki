@@ -4,7 +4,7 @@ dlab.EEG.Project()
 ```
 
 ## Description:
-A Project class which contains EEG data. Has many public functions in order to organize and manipulate data, as well as plot EEG data. 
+A Project class which contains EEG data. Has many public functions in order to organize and manipulate data, as well as plot EEG data. Uses master DataFrames to store calculated dfs from specific functions (e.g. grands stores results of compute_grands as new df under the grands df).
 
 ## Public Methods:
 * summary
