@@ -48,5 +48,11 @@ pandas.DataFrames
 ## Examples:
 ```python
 import dlab.BEH as BEH
-ExperimentName = BEH.Project()
+ExperimentName = BEH.Project(BEHdata,
+                             loadconfigs = "",
+                             PPT = "Subject",
+                             Condition = 'ConditionTrial',
+                             Item = 'ItemID',
+                             CompQAcc = "CompQuestion_ACCTrial",
+                             CompQRT = 'CompQuestion_RTTrial')
 ```
