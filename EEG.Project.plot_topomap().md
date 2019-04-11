@@ -51,7 +51,7 @@ Plot a topomap of one or multiple conditions with either contourf or pcolor.
 &nbsp;
 * **contour** (_bool_), default = True
 
-  If True, contourf will be used with numebr levels specified by nlevels. Else, pcolor will be used.
+  If True, contourf will be used with number levels specified by nlevels. Else, pcolor will be used.
 
 &nbsp;
 * **X** (_int or float_), default = 5
